@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Bootstrap/bootstrap-5.3.2-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style/style.css">
+    <link rel="icon" href="structure-image/duck.png" type="image/x-icon">
+    <title>WE League</title>
+</head>
+
+<!--
+    وَعَسَى أَنْ تَكْرَهُوا شَيْئًا وَهُوَ خَيْرٌ لَكُمْ...
+    يعني قدر تعبي وبلاش تاخد حاجه من الكود او تلعب فيه
+    انا عارف انه مفتوح كده كده
+    فـ انا عارف انك جامد فـ خليك جامد بزياده 
+    ولو حابب تبص علي اي حاجه فيه كلمني وهخليك تبص وتعمل ال انت عايزه 
+    لكن بلاش تاخد منو حاجه من ال inspect وكلمني لو عايز حاجه هديهالك
+-->
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+            <a href="index.html">
+                <img class="navbar-brand" src="structure-image/logo/LOGO.jpg" width="75px">
+            </a>
+            <div class="logo-name">
+                <h4><span class="Name">WE League</span><br> ChampionShip</h4>
+            </div>
+            <div class="dropdown border-3 border-bottom mobile-only">
+                <a class="btn bg-transparent text-dark fw-bold dropdown-toggle" role="button" id="dropdownMenuLink"
+                    data-bs-toggle="dropdown">
+                    Home
+                </a>
+                <ul class="dropdown-menu">
+                    <li class="hovering"><a class="dropdown-item" href="">Home</a></li>
+                    <li class="hovering"><a class="dropdown-item" href="#Next-Match">Next Match</a></li>
+                    <li class="hovering"><a class="dropdown-item" href="#Participating">Participating Teams</a></li>
+                    <li class="hovering"><a class="dropdown-item" href="#live-scores">Week Fixtures</a></li>
+                    <li class="hovering"><a class="dropdown-item" href="#highlights">Match Highlights</a></li>
+                    <li class="hovering"><a class="dropdown-item" href="#standings">Top Scores</a></li>
+                </ul>
+            </div>
+            <ul class="nav mobile-only" style="--bs-scroll-height: 100px;">
+                <li class="nav-item hovering">
+                    <a href="Standing/index.html" class="nav-link text-dark border-0">
+                        Standing
+                    </a>
+                </li>
+                <li class="nav-item hovering">
+                    <a href="/match-schedule/" class="nav-link text-dark border-0">
+                        Match Schedule
+                    </a>
+                </li>
+                <li class="nav-item hovering">
+                    <a href="Random-Draw/index.html" target="_blank" class="nav-link text-dark border-0">Draw</a>
+                </li>
+            </ul>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar"
+                aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarScroll">
+                <form class="d-flex collapse navbar-collapse" role="search">
+                    <!-- <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" id="fform"> -->
+                    <!-- <button class="btn btn-outline-success" type="submit">Search</button> -->
+                </form>
+                <ul class="navbar-nav me-auto my-2 my-lg-0 navbar-nav-scroll" style="--bs-scroll-height: 100px;">
+                    <li class="nav-item border-3 hovering">
+                        <div class="dropdown border-3 border-bottom">
+                            <a class="btn bg-transparent text-dark fw-bold dropdown-toggle" role="button"
+                                id="dropdownMenuLink" data-bs-toggle="dropdown">
+                                Home
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li class="hovering"><a class="dropdown-item" href="">Home</a></li>
+                                <li class="hovering"><a class="dropdown-item" href="#Next-Match">Next Match</a></li>
+                                <li class="hovering"><a class="dropdown-item" href="#Participating">Participating
+                                        Teams</a></li>
+                                <li class="hovering"><a class="dropdown-item" href="#live-scores">Week Fixtures</a>
+                                </li>
+                                <li class="hovering"><a class="dropdown-item" href="#highlights">Match
+                                        Highlights</a>
+                                </li>
+                                <li class="hovering"><a class="dropdown-item" href="#standings">Top Scores</a></li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li class="nav-item hovering">
+                        <a href="Standing/index.html" class="nav-link text-dark border-0">
+                            Standing
+                        </a>
+                    </li>
+                    <li class="nav-item hovering">
+                        <a href="Match-Schedule/index.html" class="nav-link text-dark border-0">
+                            Match Schedule
+                        </a>
+                    </li>
+                    <li class="nav-item hovering">
+                        <a href="Random-Draw/index.html" target="_blank" class="nav-link text-dark border-0">Draw</a>
+                    </li>
+                </ul>
+            </div>
+            <button id="zorar" class="navbar-toggler" type="button" data-bs-toggle="offcanvas"
+                data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+        </div>
+    </nav>
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Menu</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+            <div class="accordion" id="accordionExample">
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingOne">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                            Home
+                        </button>
+                    </h2>
+                    <div id="collapseOne" class="accordion-collapse collapse" aria-labelledby="headingOne"
+                        data-bs-parent="#accordionExample">
+                        <div class="accordion-body">
+                            <ul class="navbar-nav">
+                                <li class="nav-item border-3 border-bottom"><a class="nav-link" href="">Home</a>
+                                </li>
+                                <li class="nav-item border-3 border-bottom"><a class="nav-link" href="#Next-Match">Next
+                                        Match</a></li>
+                                <li class="nav-item border-3 border-bottom"><a class="nav-link"
+                                        href="#Participating">Participating Teams</a></li>
+                                <li class="nav-item border-3 border-bottom"><a class="nav-link" href="#live-scores">Week
+                                        Fixtures</a></li>
+                                <li class="nav-item border-3 border-bottom"><a class="nav-link" href="#highlights">Match
+                                        Highlights</a></li>
+                                <li class="nav-item border-3 border-bottom"><a class="nav-link" href="#standings">Top
+                                        Scores</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingTwo">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                            Standing
+                        </button>
+                    </h2>
+                    <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo"
+                        data-bs-parent="#accordionExample">
+                        <div class="accordion-body">
+                            <ul class="navbar-nav ">
+                                <li class="nav-item border-3 border-bottom">
+                                    <a href="/Standing/index.html#groupA" class="nav-link">Group A</a>
+                                </li>
+                                <li class="nav-item border-3 border-bottom">
+                                    <a href="/Standing/index.html#groupB" class="nav-link">Group B</a>
+                                </li>
+                                <li class="nav-item border-3 border-bottom">
+                                    <a href="/Standing/index.html#groupC" class="nav-link">Group C</a>
+                                </li>
+                                <li class="nav-item border-3 border-bottom">
+                                    <a href="/Standing/index.html#groupD" class="nav-link">Group D</a>
+                                </li>
+                                <li class="nav-item border-3 border-bottom">
+                                    <a href="/Standing/index.html#groupE" class="nav-link">Group E</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingThree">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                            Match Schedule
+                        </button>
+                    </h2>
+                    <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree"
+                        data-bs-parent="#accordionExample">
+                        <div class="accordion-body">
+                            <ul class="navbar-nav ">
+                                <li class="nav-item border-3 border-bottom">
+                                    <a href="Match-Schedule/index.html#group-1" class="nav-link">Week 1</a>
+                                </li>
+                                <li class="nav-item border-3 border-bottom">
+                                    <a href="Match-Schedule/index.html#group-2" class="nav-link">Week 2</a>
+                                </li>
+                                <li class="nav-item border-3 border-bottom">
+                                    <a href="Match-Schedule/index.html#group-3" class="nav-link">Week 3</a>
+                                </li>
+                                <li class="nav-item border-3 border-bottom">
+                                    <a href="Match-Schedule/index.html#group-4" class="nav-link">Week 4</a>
+                                </li>
+                                <li class="nav-item border-3 border-bottom">
+                                    <a href="Match-Schedule/index.html#group-5" class="nav-link">Week 5</a>
+                                </li>
+                                <li class="nav-item border-3 border-bottom">
+                                    <a href="Match-Schedule/index.html#group-6" class="nav-link">Week 6</a>
+                                </li>
+                                <li class="nav-item border-3 border-bottom">
+                                    <a href="/Match-Schedule/index.html#group-7" class="nav-link">Week 7</a>
+                                </li>
+                                <li class="nav-item border-3 border-bottom">
+                                    <a href="/Match-Schedule/index.html#group-8" class="nav-link">Week 8</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingFour">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                            Statistics
+                        </button>
+                    </h2>
+                    <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour"
+                        data-bs-parent="#accordionExample">
+                        <div class="accordion-body">
+                            <ul class="navbar-nav ">
+                                <li class="nav-item border-3 border-bottom">
+                                    <a href="Statistics/index.html#Top-Scorers" class="nav-link">Top Score</a>
+                                </li>
+                                <li class="nav-item border-3 border-bottom">
+                                    <a href="Statistics/index.html#Assist-Providers" class="nav-link">Assist
+                                        Providers</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingFive">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
+                            Draw
+                        </button>
+                    </h2>
+                    <div id="collapseFive" class="accordion-collapse collapse" aria-labelledby="headingFive"
+                        data-bs-parent="#accordionExample">
+                        <div class="accordion-body">
+                            <ul class="navbar-nav ">
+                                <li class="nav-item border-3 border-bottom">
+                                    <a href="/Random-Draw/index.html" target="_blank" class="nav-link">Draw</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="carousel-container">
+        <div class="carousel-item-large">
+            <div id="carouselExampleInterval1" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active" data-bs-interval="10000">
+                        <img src="" class="d-block w-100" id="png-1">
+                    </div>
+                    <div class="carousel-item" data-bs-interval="2000">
+                        <img src="" class="d-block w-100" id="png-2">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="" class="d-block w-100" id="png-3">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="" class="d-block w-100" id="png-4">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="" class="d-block w-100" id="png-5">
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleInterval1"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleInterval1"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+
+        <div class="carousel-item-small">
+            <div id="carouselExampleInterval2" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner ">
+                    <img src="" class="d-block w-100" id="Right-Side">
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Next-Match -->
+    <div class="title" id="Next-Match">
+        <h2>Next Match Starts In:</h2>
+        <div id="countdown-timer">00:00:00</div>
+    </div>
+    <!-- Participating-Teams -->
+    <div class="Participating-Teams" id="Participating">
+        <div class="title" id="team">
+            <h2>Participating Teams</h2>
+        </div>
+        <div class="portfolio-item">
+            <div class="team">
+                <a href="">
+                    <img src="">
+                    <h5 class="team-title"></h5>
+                </a>
+            </div>
+        </div>
+        <div class="portfolio-item">
+            <div class="team">
+                <a href="">
+                    <img src="">
+                    <h5 class="team-title"></h5>
+                </a>
+            </div>
+        </div>
+        <div class="portfolio-item">
+            <div class="team">
+                <a href="">
+                    <img src="">
+                    <h5 class="team-title"></h5>
+                </a>
+            </div>
+        </div>
+        <div class="portfolio-item">
+            <div class="team">
+                <a href="">
+                    <img src="">
+                    <h5 class="team-title"></h5>
+                </a>
+            </div>
+        </div>
+        <div class="portfolio-item">
+            <div class="team">
+                <a href="">
+                    <img src="">
+                    <h5 class="team-title"></h5>
+                </a>
+            </div>
+        </div>
+    </div>
+    <!-- Week Fixtures -->
+    <div id="live-scores" class="Week-Fixtures">
+        <div class="title" id="team">
+            <h2> Week Fixtures</h2>
+            <div class="game">
+                <button type="button" class="btn" data-bs-toggle="modal" data-bs-target="#exampleModal-15">
+                    <div class="match">
+                        <a href="">
+                            <img src="structure-image/Week-Fixtures/Final-Week.jpg">
+                        </a>
+                        <h3>Championship winners</h3>
+                        <div class="score">
+                            <h5>Team 3/4</h5>
+                            <!-- <span>0</span> - <span>0</span> -->
+                        </div>
+                        <div class="boxx">
+
+                        </div>
+                    </div>
+                </button>
+
+            </div>
+        </div>
+
+        <div class="game">
+            <button type="button" class="btn" data-bs-toggle="modal" data-bs-target="#exampleModal-3">
+                <div class="match">
+                    <a href="">
+                        <img src="structure-image/Week-Fixtures/04-12.jpg">
+                    </a>
+                    <h3>3/6 vs TE</h3>
+                    <span>Third Place</span>
+                    <div class="score">
+                        <h5>17/12/2024</h5>
+                        <!-- <span>0</span> - <span>0</span> -->
+                    </div>
+                    <div class="boxx">
+                        <p>Score Here!</p>
+                        <!-- <p>Final Score</p> -->
+                    </div>
+                </div>
+            </button>
+            <div class="modal fade" id="exampleModal-3" tabindex="-1" aria-labelledby="exampleModalLabel"
+                aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="exampleModalLabel">Dash-Board</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body">
+                            <!-- Content here -->
+                            <div class="match">
+                                <img src="structure-image/Week-Fixtures/04-12res.jpg">
+                                <!-- <h3>3/1 vs 3/2</h3> -->
+                                <div class="score">
+                                    <span>0</span> - <span>0</span>
+                                </div>
+                                <h5>Score</h5>
+                                <div class="separete">
+                                    <div class="fi">
+                                        <!-- <img src="structure-image/Week-Fixtures/soccer-player.png">
+                                        <p>Omar Weza</p>
+                                        <img src="structure-image/Week-Fixtures/soccer-player.png">
+                                        <p>Omar Weza</p> -->
+                                    </div>
+                                    <div class="se">
+                                        <!-- <img src="structure-image/Week-Fixtures/soccer-player.png">
+                                        <p> Motaz Mostafa</p>
+                                        <img src="structure-image/Week-Fixtures/yellow-card.png">
+                                        <p> Ammar Mohamed</p> -->
+                                    </div>
+                                </div>
+                                <!-- <p>Final Score</p> -->
+                            </div>
+                        </div>
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="game">
+            <button type="button" class="btn" data-bs-toggle="modal" data-bs-target="#exampleModal-4">
+                <div class="match">
+                    <a href="">
+                        <img src="structure-image/Week-Fixtures/05-12.jpg">
+                    </a>
+                    <h3>3/4 vs 3/3</h3>
+                    <span>Final Match</span>
+                    <div class="score">
+                        <h5>10/12/2024</h5>
+                        <!-- <span>0</span> - <span>0</span> -->
+                    </div>
+                    <div class="boxx">
+                        <p>Score Here!</p>
+                        <!-- <p>Final Score</p> -->
+                    </div>
+                </div>
+            </button>
+            <div class="modal fade" id="exampleModal-4" tabindex="-1" aria-labelledby="exampleModalLabel"
+                aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="exampleModalLabel">Dash-Board</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body">
+                            <!-- Content here -->
+                            <div class="match">
+                                <img src="structure-image/Week-Fixtures/05-12res.jpg">
+                                <!-- <h3>3/1 vs 3/2</h3> -->
+                                <div class="score">
+                                    <span>4</span> - <span>2</span>
+                                </div>
+                                <h5>Score</h5>
+                                <div class="separete">
+                                    <div class="fi">
+                                        <img src="structure-image/Week-Fixtures/soccer-player.png">
+                                        <p>Khaled Mohamed</p>
+                                        <img src="structure-image/Week-Fixtures/soccer-player.png">
+                                        <p>Omar Weza</p>
+                                        <img src="structure-image/Week-Fixtures/soccer-player.png">
+                                        <p>Omar Weza</p>
+                                        <img src="structure-image/Week-Fixtures/soccer-player.png">
+                                        <p>AbdElRahman Maged</p>
+                                        <img src="structure-image/Week-Fixtures/yellow-card.png">
+                                        <p>Ali Ahmed</p>
+                                    </div>
+                                    <div class="se">
+                                        <img src="structure-image/Week-Fixtures/soccer-player.png">
+                                        <p> Ali Khaled</p>
+                                        <img src="structure-image/Week-Fixtures/soccer-player.png">
+                                        <p> Karem Mohamed</p>
+                                        <img src="structure-image/Week-Fixtures/yellow-card.png">
+                                        <p> Ali Khaled</p>
+                                    </div>
+                                </div>
+                                <!-- <p>Final Score</p> -->
+                            </div>
+                        </div>
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+    <!--  -->
+    <!-- Highlights -->
+    <div id="highlights" class="highlights">
+        <div class="title">
+            <h2>Match Highlights</h2>
+        </div>
+        <div class="highlight-video">
+            <h6>Highlights from the Last Match!</h6>
+            <iframe id="iframe" src="https://www.youtube.com/embed/ccwi6xIgY-A" frameborder="0" allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+    <!-- Statistics -->
+    <div class="containeer" id="standings">
+        <div class="title" id="standing">
+            <h2>Statistics</h2>
+        </div>
+        <div class="list-container">
+            <h2>Scores</h2>
+            <div class="card">
+                <div class="content-container">
+                    <div class="score-image1"></div>
+                    <h3 class="game-name">Sohib Mohamed</h3>
+                </div>
+                <h1 class="rating">#1</h1>
+            </div>
+            <div class="card">
+                <div class="content-container">
+                    <div class="score-image2"></div>
+                    <h3 class="game-name">Ahmed Ibrahim</h3>
+                </div>
+                <h1 class="rating">#2</h1>
+            </div>
+            <div class="card">
+                <div class="content-container">
+                    <div class="score-image3"></div>
+                    <h3 class="game-name">Khaled Mohamed</h3>
+                </div>
+                <h1 class="rating">#3</h1>
+            </div>
+        </div>
+        <div class="list-container">
+            <h2>Assister</h2>
+            <div class="card">
+                <div class="content-container">
+                    <div class="ass-image1"></div>
+                    <h3 class="game-name">Martin Emad</h3>
+                </div>
+                <h1 class="rating">#1</h1>
+            </div>
+            <div class="card">
+                <div class="content-container">
+                    <div class="ass-image2"></div>
+                    <h3 class="game-name">Omar Mohamed</h3>
+                </div>
+                <h1 class="rating">#2</h1>
+            </div>
+            <div class="card">
+                <div class="content-container">
+                    <div class="ass-image3"></div>
+                    <h3 class="game-name">Ahmed El-Sayed</h3>
+                </div>
+                <h1 class="rating">#3</h1>
+            </div>
+        </div>
+    </div>
+    <!-- </div> -->
+
+    <!-- footer -->
+    <div class="container" id="footer">
+        <footer class="footer">
+            <div class="footer-section">
+                <h5>Section</h5>
+                <ul>
+                    <li><a href="">Home</a></li>
+                    <li><a href="">Features</a></li>
+                    <li><a href="">Pricing</a></li>
+                    <li><a href="">FAQs</a></li>
+                    <li><a href="">About</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h5>Section</h5>
+                <ul>
+                    <li><a href="">Home</a></li>
+                    <li><a href="">Features</a></li>
+                    <li><a href="">Pricing</a></li>
+                    <li><a href="">FAQs</a></li>
+                    <li><a href="">About</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <img src="structure-image/untitled-goose-game-ismay-orleando.png" id="sor">
+            </div>
+            <div class="footer-section newsletter">
+                <h5>Subscribe to our newsletter</h5>
+                <!-- <p>Monthly digest of what's new and exciting from us.</p> -->
+                <div>
+                    <input type="text" id="email" placeholder="Email address">
+                    <button type="button" id="subscribeBtn" onclick="submitForm()">Subscribe</button>
+                    <div class="spinner" id="spinner"></div>
+                </div>
+                <div class="alert" id="alert"></div>
+            </div>
+
+        </footer>
+        <div class="footer-bottom">
+            <p>© 2024 WezA Production Company, Inc. All rights reserved.</p>
+            <ul class="social-icons">
+                <li><a href="https://wa.me/201150665030" target="_blank">
+                        <i class="fab fa-whatsapp"></i>
+                        WhatsApp</a>
+                </li>
+                <li>
+                    <a href="https://www.instagram.com/omar_weza_" target="_blank">
+                        <i class="fab fa-instagram"></i>
+                        Instagram</a>
+                </li>
+                <li>
+                    <a href="https://www.facebook.com/profile.php?id=100080360345534" target="_blank">
+                        <i class="fab fa-facebook-f"></i>
+                        Facebook</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+</body>
+<script src="Bootstrap/bootstrap-5.3.2-dist/js/bootstrap.bundle.min.js"></script>
+<script src="style/script.js"></script>
+<script>// Countdown Timer
+    const countdown = () => {
+        const now = new Date();
+        let countDate = new Date();
+        const currentDay = now.getDay();
+        if (currentDay === 4) {
+            countDate.setDate(now.getDate() + 3);
+        } else if (currentDay === 5) {
+            countDate.setDate(now.getDate() + 2);
+        } else if (currentDay === 6) {
+            countDate.setDate(now.getDate() + 1);
+        } else {
+            countDate.setDate(now.getDate() + 1);
+        }
+        countDate.setHours(12, 0, 0, 0);
+        const gap = countDate.getTime() - now.getTime();
+        const second = 1000;
+        const minute = second * 60;
+        const hour = minute * 60;
+        const day = hour * 24;
+        const textDay = Math.floor(gap / day);
+        const textHour = Math.floor((gap % day) / hour);
+        const textMinute = Math.floor((gap % hour) / minute);
+        const textSecond = Math.floor((gap % minute) / second);
+
+        document.getElementById('countdown-timer').innerText = `${textDay}d ${textHour}h ${textMinute}m ${textSecond}s`;
+
+        if (gap < 0) {
+            document.getElementById('countdown-timer').innerText = "Match Started!";
+        }
+    }
+    setInterval(countdown, 1000);
+</script>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="style/change-Image.js"></script>
+<script src="style/code.js"></script>
+
+</html>

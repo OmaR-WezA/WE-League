@@ -1,0 +1,104 @@
+/* @import url('comingSoon.css'); */
+
+nav {
+    font: italic small-caps bold 16px/2 cursive;
+    z-index: 5;
+}
+
+.mobile-only {
+    display: none;
+}
+
+
+
+
+/* @media (min-width: 768px) { */
+@media (min-width: 768px) and (max-width: 991px) {
+    .mobile-only {
+        display: flex;
+    }
+}
+
+@media (min-width: 992px) {
+    .mobile-only {
+        display: none;
+
+    }
+
+}
+
+
+
+@media only screen and (min-width:300px) {
+    .Name {
+        margin-left: 18%;
+    }
+
+    .Name {
+        font-size: 1rem;
+    }
+
+    .logo-name h4 {
+        font-size: 1.1rem;
+    }
+}
+
+@media only screen and (min-width:375px) {
+    .Name {
+        margin-left: 18%;
+    }
+
+    .Name {
+        font-size: 1.15rem;
+    }
+
+    .logo-name h4 {
+        font-size: 1.25rem;
+    }
+}
+
+@media only screen and (min-width:768px) {
+    .Name {
+        margin-left: 15%;
+    }
+
+    .Name {
+        font-size: 1rem;
+    }
+
+    .logo-name h4 {
+        font-size: 1.25rem;
+    }
+}
+
+@media only screen and (min-width:991px) {
+    .hovering:hover {
+        transform: scale(1.1, 1.1);
+        transition: 0.2s ease;
+        background-color: rgba(128, 128, 128, 0.301);
+        margin: 0 4px;
+    }
+
+    .spaces {
+        letter-spacing: 0.7px;
+    }
+
+    #fform {
+        width: 50%;
+        margin: 0 25%;
+    }
+
+    .Name {
+        margin-left: 15%;
+    }
+
+    .Name {
+        font-size: 1.25rem;
+    }
+
+    .logo-name h4 {
+        font-size: 1.5rem;
+    }
+
+    /* End Nav */
+}
